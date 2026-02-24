@@ -1,0 +1,25 @@
+# 의존성 패키지 (용량이 크고 npm install로 재생성 가능)
+node_modules/
+
+# 빌드 결과물 (배포 시 생성되는 파일들)
+dist/
+build/
+
+# 환경 변수 파일 (보안 민감 정보 - 가장 중요!)
+.env
+.env.local
+.env.*.local
+
+# 로그 파일
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# 에디터 및 OS 설정 파일
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# 테스트 결과물
+/coverage
